@@ -1,0 +1,2 @@
+INC-101|Caída de enlace de red|ALTA
+INC-102|Reemplazar teclado|BAJA

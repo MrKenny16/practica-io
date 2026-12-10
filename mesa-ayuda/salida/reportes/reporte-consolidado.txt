@@ -1,0 +1,17 @@
+REPORTE DE INCIDENCIAS
+======================
+
+Archivo procesado: incidencias-lunes.txt, incidencias-martes.txt, incidencias-miercoles.txt
+
+Total de incidencias: 7
+
+Prioridad ALTA: 3
+Prioridad MEDIA: 2
+Prioridad BAJA: 2
+
+INCIDENCIAS DE ALTA PRIORIDAD
+--
+
+INC-101 - Caída de enlace de red
+INC-103 - Error en base de datos
+INC-105 - Fallo en respaldo nocturno

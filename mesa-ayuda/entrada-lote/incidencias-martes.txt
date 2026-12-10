@@ -1,0 +1,2 @@
+INC-103|Error en base de datos|ALTA
+INC-104|Configurar impresora de red|MEDIA

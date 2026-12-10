@@ -1,0 +1,3 @@
+INC-105|Fallo en respaldo nocturno|ALTA
+INC-106|Solicitud de licencia de software|MEDIA
+INC-107|Limpieza de equipo de cómputo|BAJA

@@ -1,0 +1,3 @@
+INC-101|Caída de enlace de red|ALTA
+INC-103|Error en base de datos|ALTA
+INC-105|Fallo en respaldo nocturno|ALTA
